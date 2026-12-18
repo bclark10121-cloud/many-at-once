@@ -1,0 +1,27 @@
+# Credits
+
+Many at Once is an original game. The fight maths, the start screen's clouds, shadows and reeds and the sound effects
+are made in code for this game. No personal names here (G1.11).
+
+## Music (found through the Patch.gg asset library)
+
+- Start screen: "Truth in the Stones" by Kevin MacLeod (incompetech.com, https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700059), licensed Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).
+  Changes for this game: cut to its first 3 minutes with a 4 second fade out, level set to about -18 LUFS with its peaks under -1 dBTP (G5.28), converted to Ogg Vorbis. File `audio/title.ogg`.
+- Play: "Hot Pursuit" by Kevin MacLeod (incompetech.com, https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700084), licensed Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).
+  Changes for this game: level set to about -18 LUFS with its peaks under -1 dBTP (G5.28), converted to Ogg Vorbis. File `audio/play.ogg`.
+
+## Font
+
+- Title font: Barrio by The Barrio Project Authors, from Google Fonts (https://fonts.google.com/specimen/Barrio). Licensed under the SIL Open Font License, Version 1.1 (`fonts/OFL-Barrio.txt`, https://openfontlicense.org).
+  File `fonts/title.woff2`.
+
+## Made for this game
+
+- Pictures: the start screen backdrop (`art/title_backdrop.webp`, from `art_src/reference/title_backdrop.jpg`) and the app icon (the sling and glove, `icon_src/`), made with Google Gemini for this game. Our own.
+- The start screen scene, Cloud shadows: the clouds, their shadows, the reeds and the birds drawn in code over the backdrop (`scripts/title_art.gd`). Our own.
+- Sound effects: Leather and stone, made in code by `tools/make_sfx_game.py` (`audio/sling.wav` to `audio/bag.wav`). Our own.
+- The menu sounds `audio/click.wav`, `audio/blip.wav` and `audio/pick.wav`, made in code by the studio starter. Our own.
+
+## Tools
+
+- Godot Engine 4.7. https://godotengine.org (MIT licence)
