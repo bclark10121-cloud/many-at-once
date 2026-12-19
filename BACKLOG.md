@@ -1,9 +1,10 @@
 # Many at Once: backlog
 
-Updated 2026-12-19 with 0.3.0. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
+Updated 2026-12-19 with 0.3.1. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
 
 ## Done
 
+- 0.3.1 The bow (2026-12-19). Bows replace slings: Short bow, Herder's bow and Long bow, and old saves keep their weapons. The herder rendered again with the Woven grip bow and a quiver, with real archery motions in eight directions. Arrows in flight and stuck in the turf. Heavy Stone becomes Through Shot: one arrow through every grazer in its line, with a personal best in Records. New bow sounds, the Glove and bow icon and the tagline "Let them crowd in. One arrow goes through them all." (BC's picks, "Use your recommendations").
 - 0.3.0 The look (2026-12-19). The herder and the grazers come from 3D models made from BC's approved views, drawn in eight directions: she stands, runs, walks, throws, throws on the run, casts Heavy Stone and falls, and the toads hop, lean back before a bite and lunge. The near pasture is painted from eight approved pictures: grass, marsh, earth and water, stone walls and round pens, the town wall and gate, the minibus stop, mounds, boulders and swaying reeds. She keeps walking at full speed while she throws (BC: "the character needs to be able to shoot and move at the same time").
 - 0.2.0 The drop (2026-12-18). Gear drops from grazers with random traits in four tiers, each a word, a color and woven bands: Plain, Banded, Woven and Gold thread. Four Gold thread items that change a rule: Twin Cord, The Patched Jacket, Bottle Cap Ring and Brass Whistle. Walk over gear to pick it up, or click its label. The bag of 8 by 4 cells and ten gear slots, with an item card that compares against what you wear. Slings, shields, hats, jackets, gloves, belts, boots, necks and rings change damage, throw speed, range, armor, block, health, mana, walk speed and more. Coins and gear left on the ground now stay after a reload. Full Bag and Gold Thread can be earned.
 - 0.1.0 Walk and hit (2026-12-18). The near pasture in a gray box at the classic isometric angle. Click, stick or touch to walk. The sling throw and Heavy Stone. Packs of grazers that wake together and bite with a warning. Health, mana and a belt of four potions. Coins. The fall: you wake at the minibus stop and your coins wait in a bag where you fell. Easy, Normal and Hard. The Cloud shadows start screen, the Barrio title, the Adobe and rust menus, the Sling and glove icon, Truth in the Stones, Hot Pursuit and the Leather and stone sounds.
@@ -11,12 +12,11 @@ Updated 2026-12-19 with 0.3.0. BC decides the order. This file is copied to the 
 
 ## Now
 
-- Next: 0.3.1 The bow, on BC's go. A decision page for the new icon and tagline comes first.
+- Next: BC's pick from the ideas below. The plan's next release is 0.4.0 Town.
 
 ## Asked for by BC, not built yet
 
 - A classic isometric action role playing game with the same camera and main mechanics as the classics, minor changes only (BC, 2026-12-18). Releases 0.4 to 0.9 below.
-- The bow (BC, 2026-12-19: "default weapon should be a bow and arrow instead of current weapon", then "Bows replace slings" and "Ship 0.3.0, bow next"). Release 0.3.1: every weapon becomes a bow, stones become arrows, Heavy Stone becomes a heavy arrow skill, the sling coil comes off her model and the herder sheets are rendered again with a bow. The icon (Sling and glove) and the tagline ("one stone") need new picks on a decision page.
 - A boss inside the pump house ends the first area (BC, 2026-12-18). Its look and name come on a later decision page.
 - Inside the drum as the area after the lake pasture (BC, 2026-12-18).
 
@@ -33,7 +33,7 @@ The plan's releases:
 
 More skills for the herder's tree:
 
-7. Sling: Skipping Stone (bounces between foes).
+7. Bow: Skipping Arrow (glances off one grazer to the next).
 8. Staff: Hold the Line (a short guard that pushes back the next hits).
 9. Herd: Rope Pen (a ring that slows every foe inside).
 
@@ -56,13 +56,19 @@ Small things found in 0.3.0:
 18. On the move her legs run toward her target, so running across her aim looks like a slide. A run that turns her hips toward the walk would fix it.
 19. A move or stop drops an attack, skill or pick waiting for the end of a throw, but not a waiting Shift click throw.
 
+Small things found in 0.3.1:
+
+20. At full draw the arrow on her sprite points about 13 degrees off the line the real arrow flies.
+21. Arrows fly over walls and pens, as the stones did. They could stop at a wall.
+22. The woven bands on her bow show as 1 to 2 pixel stripes at game size.
+
 ## Later
 
-20. A second area: inside the drum, the decks of the sunken machine.
-21. More classes.
-22. Sets and more Gold thread items.
-23. Gambling at a market stall.
-24. A loot compare piece shared with Grave Odds through the kit (needs BC's yes, G10.5).
+23. A second area: inside the drum, the decks of the sunken machine.
+24. More classes.
+25. Sets and more Gold thread items.
+26. Gambling at a market stall.
+27. A loot compare piece shared with Grave Odds through the kit (needs BC's yes, G10.5).
 
 ## Not planned
 
@@ -85,3 +91,4 @@ Small things found in 0.3.0:
 - 2026-12-19: "the character needs to be able to shoot and move at the same time". She keeps walking while she throws.
 - 2026-12-19: "We need to start using nano banana pro to start building out the first level and character", then "Paint the level" and "Approve them" for the eight level pictures.
 - 2026-12-19: "default weapon should be a bow and arrow instead of current weapon", then "Bows replace slings" and "Ship 0.3.0, bow next".
+- 2026-12-19: "Start 0.3.1", then "Use your recommendations" on https://bclark10121-cloud.github.io/bc-decisions/2026-12-19-n67-bow/ : the Glove and bow icon, the Woven grip bow, Through Shot and the tagline "Let them crowd in. One arrow goes through them all."
