@@ -1,15 +1,16 @@
 # Many at Once: backlog
 
-Updated 2026-12-18 with 0.1.0. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
+Updated 2026-12-18 with 0.2.0. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
 
 ## Done
 
+- 0.2.0 The drop (2026-12-18). Gear drops from grazers with random traits in four tiers, each a word, a color and woven bands: Plain, Banded, Woven and Gold thread. Four Gold thread items that change a rule: Twin Cord, The Patched Jacket, Bottle Cap Ring and Brass Whistle. Walk over gear to pick it up, or click its label. The bag of 8 by 4 cells and ten gear slots, with an item card that compares against what you wear. Slings, shields, hats, jackets, gloves, belts, boots, necks and rings change damage, throw speed, range, armor, block, health, mana, walk speed and more. Coins and gear left on the ground now stay after a reload. Full Bag and Gold Thread can be earned.
 - 0.1.0 Walk and hit (2026-12-18). The near pasture in a gray box at the classic isometric angle. Click, stick or touch to walk. The sling throw and Heavy Stone. Packs of grazers that wake together and bite with a warning. Health, mana and a belt of four potions. Coins. The fall: you wake at the minibus stop and your coins wait in a bag where you fell. Easy, Normal and Hard. The Cloud shadows start screen, the Barrio title, the Adobe and rust menus, the Sling and glove icon, Truth in the Stones, Hot Pursuit and the Leather and stone sounds.
 - Before 0.1.0: the plan, the brief, the look and sound page and BC's picks (2026-12-18).
 
 ## Now
 
-- Next: 0.2.0 The drop, on BC's go.
+- Next: 0.3.0 The look, on BC's go.
 
 ## Asked for by BC, not built yet
 
@@ -21,34 +22,38 @@ Updated 2026-12-18 with 0.1.0. BC decides the order. This file is copied to the 
 
 The plan's releases:
 
-1. 0.2.0 The drop: random gear with traits and tiers (Plain, Banded, Woven and Gold thread), the grid bag, the ten gear slots and gold that buys.
-2. 0.3.0 The look: the herder in 8 directions, the grazers, the near pasture and the start screen in Inked and flat.
-3. 0.4.0 Town: the smith, the healer, the potion stall, the stash and the whistle that calls the minibus home.
-4. 0.5.0 Levels and skills: XP, points for four stats, the skill tree and the first skill of each branch.
-5. 0.6.0 The wet pasture and the reeds: zones 2 and 3, skitters, criers and spitters, zones in a new order each visit.
-6. 0.7.0 Champions: champion packs with random powers and named grazers.
-7. 0.8.0 Under the pump house: two dungeon floors, heavies and the boss that ends the first area.
-8. 0.9.0 The harder tier: the area again on a harder tier with better loot, and the minibus stops as waypoints.
+1. 0.3.0 The look: the herder in 8 directions, the grazers, the near pasture and the start screen in Inked and flat.
+2. 0.4.0 Town: the smith who buys and sells gear, the healer, the potion stall, the stash and the whistle that calls the minibus home.
+3. 0.5.0 Levels and skills: XP, points for four stats, the skill tree and the first skill of each branch. Herding staffs come with the Staff branch.
+4. 0.6.0 The wet pasture and the reeds: zones 2 and 3, skitters, criers and spitters, zones in a new order each visit.
+5. 0.7.0 Champions: champion packs with random powers and named grazers.
+6. 0.8.0 Under the pump house: two dungeon floors, heavies and the boss that ends the first area.
+7. 0.9.0 The harder tier: the area again on a harder tier with better loot, and the minibus stops as waypoints.
 
 More skills for the herder's tree:
 
-9. Sling: Skipping Stone (bounces between foes).
-10. Staff: Hold the Line (a short guard that pushes back the next hits).
-11. Herd: Rope Pen (a ring that slows every foe inside).
+8. Sling: Skipping Stone (bounces between foes).
+9. Staff: Hold the Line (a short guard that pushes back the next hits).
+10. Herd: Rope Pen (a ring that slows every foe inside).
 
 Small things found in 0.1.0:
 
-12. Keyboard keys of their own for Drink a health potion and Drink a mana potion. Today keys 1 to 4 drink belt slots.
-13. Coins left on the ground are gone after a reload. Save the drops with the game.
-14. A short whistle or a step sound while walking.
+11. Keyboard keys of their own for Drink a health potion and Drink a mana potion. Today keys 1 to 4 drink belt slots.
+12. A short whistle or a step sound while walking.
+
+Small things found in 0.2.0:
+
+13. Twin Cord on a Shift click throw can send its second stone at the same grazer as the first.
+14. The bag screen lays itself out every frame while it is open. Lay it out only when something changes.
+15. The controller layout gets a fresh look with the skills in 0.5: the bag sits on RB until then.
 
 ## Later
 
-15. A second area: inside the drum, the decks of the sunken machine.
-16. More classes.
-17. Sets and more Gold thread items.
-18. Gambling at a market stall.
-19. A loot compare piece shared with Grave Odds through the kit (needs BC's yes, G10.5).
+16. A second area: inside the drum, the decks of the sunken machine.
+17. More classes.
+18. Sets and more Gold thread items.
+19. Gambling at a market stall.
+20. A loot compare piece shared with Grave Odds through the kit (needs BC's yes, G10.5).
 
 ## Not planned
 
@@ -66,3 +71,4 @@ Small things found in 0.1.0:
 - 2026-12-18: "Yes, recommended" to the four plan v2 questions. A boss inside the pump house ends the first area, skills take points in a tree, each level gives points for four stats and more classes come after the first area feels right.
 - 2026-12-18: "Yes, start 0.1". The brief and the art style block are approved.
 - 2026-12-18: "Yes, both". A public page repo and a Game Shelf card for the game.
+- 2026-12-18: "Start 0.2.0". The drop.

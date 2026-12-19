@@ -19,7 +19,7 @@ are made in code for this game. No personal names here (G1.11).
 
 - Pictures: the start screen backdrop (`art/title_backdrop.webp`, from `art_src/reference/title_backdrop.jpg`) and the app icon (the sling and glove, `icon_src/`), made with Google Gemini for this game. Our own.
 - The start screen scene, Cloud shadows: the clouds, their shadows, the reeds and the birds drawn in code over the backdrop (`scripts/title_art.gd`). Our own.
-- Sound effects: Leather and stone, made in code by `tools/make_sfx_game.py` (`audio/sling.wav` to `audio/bag.wav`). Our own.
+- Sound effects: Leather and stone, made in code by `tools/make_sfx_game.py` (`audio/sling.wav` to `audio/bag.wav`, and from 0.2 `audio/item_drop.wav`, `item_good.wav`, `item_gold.wav` and `equip.wav`). Our own.
 - The menu sounds `audio/click.wav`, `audio/blip.wav` and `audio/pick.wav`, made in code by the studio starter. Our own.
 
 ## Tools
