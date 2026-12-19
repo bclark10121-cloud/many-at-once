@@ -1,20 +1,22 @@
 # Many at Once: backlog
 
-Updated 2026-12-18 with 0.2.0. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
+Updated 2026-12-19 with 0.3.0. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
 
 ## Done
 
+- 0.3.0 The look (2026-12-19). The herder and the grazers come from 3D models made from BC's approved views, drawn in eight directions: she stands, runs, walks, throws, throws on the run, casts Heavy Stone and falls, and the toads hop, lean back before a bite and lunge. The near pasture is painted from eight approved pictures: grass, marsh, earth and water, stone walls and round pens, the town wall and gate, the minibus stop, mounds, boulders and swaying reeds. She keeps walking at full speed while she throws (BC: "the character needs to be able to shoot and move at the same time").
 - 0.2.0 The drop (2026-12-18). Gear drops from grazers with random traits in four tiers, each a word, a color and woven bands: Plain, Banded, Woven and Gold thread. Four Gold thread items that change a rule: Twin Cord, The Patched Jacket, Bottle Cap Ring and Brass Whistle. Walk over gear to pick it up, or click its label. The bag of 8 by 4 cells and ten gear slots, with an item card that compares against what you wear. Slings, shields, hats, jackets, gloves, belts, boots, necks and rings change damage, throw speed, range, armor, block, health, mana, walk speed and more. Coins and gear left on the ground now stay after a reload. Full Bag and Gold Thread can be earned.
 - 0.1.0 Walk and hit (2026-12-18). The near pasture in a gray box at the classic isometric angle. Click, stick or touch to walk. The sling throw and Heavy Stone. Packs of grazers that wake together and bite with a warning. Health, mana and a belt of four potions. Coins. The fall: you wake at the minibus stop and your coins wait in a bag where you fell. Easy, Normal and Hard. The Cloud shadows start screen, the Barrio title, the Adobe and rust menus, the Sling and glove icon, Truth in the Stones, Hot Pursuit and the Leather and stone sounds.
 - Before 0.1.0: the plan, the brief, the look and sound page and BC's picks (2026-12-18).
 
 ## Now
 
-- Next: 0.3.0 The look, on BC's go.
+- Next: 0.3.1 The bow, on BC's go. A decision page for the new icon and tagline comes first.
 
 ## Asked for by BC, not built yet
 
-- A classic isometric action role playing game with the same camera and main mechanics as the classics, minor changes only (BC, 2026-12-18). Releases 0.2 to 0.9 below.
+- A classic isometric action role playing game with the same camera and main mechanics as the classics, minor changes only (BC, 2026-12-18). Releases 0.4 to 0.9 below.
+- The bow (BC, 2026-12-19: "default weapon should be a bow and arrow instead of current weapon", then "Bows replace slings" and "Ship 0.3.0, bow next"). Release 0.3.1: every weapon becomes a bow, stones become arrows, Heavy Stone becomes a heavy arrow skill, the sling coil comes off her model and the herder sheets are rendered again with a bow. The icon (Sling and glove) and the tagline ("one stone") need new picks on a decision page.
 - A boss inside the pump house ends the first area (BC, 2026-12-18). Its look and name come on a later decision page.
 - Inside the drum as the area after the lake pasture (BC, 2026-12-18).
 
@@ -22,38 +24,45 @@ Updated 2026-12-18 with 0.2.0. BC decides the order. This file is copied to the 
 
 The plan's releases:
 
-1. 0.3.0 The look: the herder in 8 directions, the grazers, the near pasture and the start screen in Inked and flat.
-2. 0.4.0 Town: the smith who buys and sells gear, the healer, the potion stall, the stash and the whistle that calls the minibus home.
-3. 0.5.0 Levels and skills: XP, points for four stats, the skill tree and the first skill of each branch. Herding staffs come with the Staff branch.
-4. 0.6.0 The wet pasture and the reeds: zones 2 and 3, skitters, criers and spitters, zones in a new order each visit.
-5. 0.7.0 Champions: champion packs with random powers and named grazers.
-6. 0.8.0 Under the pump house: two dungeon floors, heavies and the boss that ends the first area.
-7. 0.9.0 The harder tier: the area again on a harder tier with better loot, and the minibus stops as waypoints.
+1. 0.4.0 Town: the smith who buys and sells gear, the healer, the potion stall, the stash and the whistle that calls the minibus home.
+2. 0.5.0 Levels and skills: XP, points for four stats, the skill tree and the first skill of each branch. Herding staffs come with the Staff branch.
+3. 0.6.0 The wet pasture and the reeds: zones 2 and 3, skitters, criers and spitters, zones in a new order each visit.
+4. 0.7.0 Champions: champion packs with random powers and named grazers.
+5. 0.8.0 Under the pump house: two dungeon floors, heavies and the boss that ends the first area.
+6. 0.9.0 The harder tier: the area again on a harder tier with better loot, and the minibus stops as waypoints.
 
 More skills for the herder's tree:
 
-8. Sling: Skipping Stone (bounces between foes).
-9. Staff: Hold the Line (a short guard that pushes back the next hits).
-10. Herd: Rope Pen (a ring that slows every foe inside).
+7. Sling: Skipping Stone (bounces between foes).
+8. Staff: Hold the Line (a short guard that pushes back the next hits).
+9. Herd: Rope Pen (a ring that slows every foe inside).
 
 Small things found in 0.1.0:
 
-11. Keyboard keys of their own for Drink a health potion and Drink a mana potion. Today keys 1 to 4 drink belt slots.
-12. A short whistle or a step sound while walking.
+10. Keyboard keys of their own for Drink a health potion and Drink a mana potion. Today keys 1 to 4 drink belt slots.
+11. A short whistle or a step sound while walking.
 
 Small things found in 0.2.0:
 
-13. Twin Cord on a Shift click throw can send its second stone at the same grazer as the first.
-14. The bag screen lays itself out every frame while it is open. Lay it out only when something changes.
-15. The controller layout gets a fresh look with the skills in 0.5: the bag sits on RB until then.
+12. Twin Cord on a Shift click throw can send its second stone at the same grazer as the first.
+13. The bag screen lays itself out every frame while it is open. Lay it out only when something changes.
+14. The controller layout gets a fresh look with the skills in 0.5: the bag sits on RB until then.
+
+Small things found in 0.3.0:
+
+15. The town wall's tin cap reads as a broad rust band, and the gate's side walls stand taller than the town wall.
+16. Stone walls are two courses high, lower than in the reference pictures.
+17. The lake ripples repeat every 6 tiles.
+18. On the move her legs run toward her target, so running across her aim looks like a slide. A run that turns her hips toward the walk would fix it.
+19. A move or stop drops an attack, skill or pick waiting for the end of a throw, but not a waiting Shift click throw.
 
 ## Later
 
-16. A second area: inside the drum, the decks of the sunken machine.
-17. More classes.
-18. Sets and more Gold thread items.
-19. Gambling at a market stall.
-20. A loot compare piece shared with Grave Odds through the kit (needs BC's yes, G10.5).
+20. A second area: inside the drum, the decks of the sunken machine.
+21. More classes.
+22. Sets and more Gold thread items.
+23. Gambling at a market stall.
+24. A loot compare piece shared with Grave Odds through the kit (needs BC's yes, G10.5).
 
 ## Not planned
 
@@ -72,3 +81,7 @@ Small things found in 0.2.0:
 - 2026-12-18: "Yes, start 0.1". The brief and the art style block are approved.
 - 2026-12-18: "Yes, both". A public page repo and a Game Shelf card for the game.
 - 2026-12-18: "Start 0.2.0". The drop.
+- 2026-12-18: "Start 0.3.0" and "Approve them" for the herder and grazer views.
+- 2026-12-19: "the character needs to be able to shoot and move at the same time". She keeps walking while she throws.
+- 2026-12-19: "We need to start using nano banana pro to start building out the first level and character", then "Paint the level" and "Approve them" for the eight level pictures.
+- 2026-12-19: "default weapon should be a bow and arrow instead of current weapon", then "Bows replace slings" and "Ship 0.3.0, bow next".

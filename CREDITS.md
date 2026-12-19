@@ -19,9 +19,12 @@ are made in code for this game. No personal names here (G1.11).
 
 - Pictures: the start screen backdrop (`art/title_backdrop.webp`, from `art_src/reference/title_backdrop.jpg`) and the app icon (the sling and glove, `icon_src/`), made with Google Gemini for this game. Our own.
 - The start screen scene, Cloud shadows: the clouds, their shadows, the reeds and the birds drawn in code over the backdrop (`scripts/title_art.gd`). Our own.
+- The herder and the grazers (from 0.3): original reference views made with Google Gemini for this game (`art_src/reference/`), turned into 3D models with Meshy (licence Private, our own) and rendered into the sprites in `art/sprites/` with Blender by `tools/sprites/` (G8.5). The herder's moves come from Meshy's motion library with the model. Our own.
+- The near pasture (from 0.3): its ground, walls, pens, town wall and props are painted level art made with Google Gemini (nano banana pro) for this game (`art_src/reference/`), turned into textures and props in `art/level/` by `tools/level/make_level_art.py` and laid out by `scripts/pasture_art.gd`. Our own.
 - Sound effects: Leather and stone, made in code by `tools/make_sfx_game.py` (`audio/sling.wav` to `audio/bag.wav`, and from 0.2 `audio/item_drop.wav`, `item_good.wav`, `item_gold.wav` and `equip.wav`). Our own.
 - The menu sounds `audio/click.wav`, `audio/blip.wav` and `audio/pick.wav`, made in code by the studio starter. Our own.
 
 ## Tools
 
 - Godot Engine 4.7. https://godotengine.org (MIT licence)
+- Blender 5.3, for the sprite renders. https://www.blender.org (GPL, a tool only: nothing of Blender ships in the game)
