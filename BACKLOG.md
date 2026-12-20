@@ -1,9 +1,10 @@
 # Many at Once: backlog
 
-Updated 2026-12-19 with 0.3.1. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
+Updated 2026-12-19 with 0.3.2. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
 
 ## Done
 
+- 0.3.2 The polish (2026-12-19). One bar at the bottom shows her shot and Through Shot with the button that fires each and the mana Through Shot costs, the potions between them. A framed HUD in the adobe and rust menu colors. Bolder inked arrows with no trail. Her bow drawn bolder with a dark string, a red grip and a bold nocked arrow. Painted pictures of every item in the bag, the card and on the grass. BC's picks: camera as now, one bar at the bottom, bolder arrow.
 - 0.3.1 The bow (2026-12-19). Bows replace slings: Short bow, Herder's bow and Long bow, and old saves keep their weapons. The herder rendered again with the Woven grip bow and a quiver, with real archery motions in eight directions. Arrows in flight and stuck in the turf. Heavy Stone becomes Through Shot: one arrow through every grazer in its line, with a personal best in Records. New bow sounds, the Glove and bow icon and the tagline "Let them crowd in. One arrow goes through them all." (BC's picks, "Use your recommendations").
 - 0.3.0 The look (2026-12-19). The herder and the grazers come from 3D models made from BC's approved views, drawn in eight directions: she stands, runs, walks, throws, throws on the run, casts Heavy Stone and falls, and the toads hop, lean back before a bite and lunge. The near pasture is painted from eight approved pictures: grass, marsh, earth and water, stone walls and round pens, the town wall and gate, the minibus stop, mounds, boulders and swaying reeds. She keeps walking at full speed while she throws (BC: "the character needs to be able to shoot and move at the same time").
 - 0.2.0 The drop (2026-12-18). Gear drops from grazers with random traits in four tiers, each a word, a color and woven bands: Plain, Banded, Woven and Gold thread. Four Gold thread items that change a rule: Twin Cord, The Patched Jacket, Bottle Cap Ring and Brass Whistle. Walk over gear to pick it up, or click its label. The bag of 8 by 4 cells and ten gear slots, with an item card that compares against what you wear. Slings, shields, hats, jackets, gloves, belts, boots, necks and rings change damage, throw speed, range, armor, block, health, mana, walk speed and more. Coins and gear left on the ground now stay after a reload. Full Bag and Gold Thread can be earned.
@@ -60,15 +61,21 @@ Small things found in 0.3.1:
 
 20. At full draw the arrow on her sprite points about 13 degrees off the line the real arrow flies.
 21. Arrows fly over walls and pens, as the stones did. They could stop at a wall.
-22. The woven bands on her bow show as 1 to 2 pixel stripes at game size.
+
+Small things found in 0.3.2:
+
+22. Clicking a round slot on the bar could fire the shot or Through Shot, for players who click the pictures.
+23. The bar keeps a fixed size with Large text. It could grow with the text size (G5.13).
+24. Holding the mouse to walk and dragging onto the bar keeps walking to the ground under the bar.
+25. In a window narrower than 16:9 the health frame overlaps the grazer bar.
 
 ## Later
 
-23. A second area: inside the drum, the decks of the sunken machine.
-24. More classes.
-25. Sets and more Gold thread items.
-26. Gambling at a market stall.
-27. A loot compare piece shared with Grave Odds through the kit (needs BC's yes, G10.5).
+26. A second area: inside the drum, the decks of the sunken machine.
+27. More classes.
+28. Sets and more Gold thread items.
+29. Gambling at a market stall.
+30. A loot compare piece shared with Grave Odds through the kit (needs BC's yes, G10.5).
 
 ## Not planned
 
@@ -92,3 +99,4 @@ Small things found in 0.3.1:
 - 2026-12-19: "We need to start using nano banana pro to start building out the first level and character", then "Paint the level" and "Approve them" for the eight level pictures.
 - 2026-12-19: "default weapon should be a bow and arrow instead of current weapon", then "Bows replace slings" and "Ship 0.3.0, bow next".
 - 2026-12-19: "Start 0.3.1", then "Use your recommendations" on https://bclark10121-cloud.github.io/bc-decisions/2026-12-19-n67-bow/ : the Glove and bow icon, the Woven grip bow, Through Shot and the tagline "Let them crowd in. One arrow goes through them all."
+- 2026-12-19: "improve the character, the weapons, UI/UX, in the next release, the graphics are not great right now" and "the bow, the arrows, the graphic that shows what each button does". Picks on https://bclark10121-cloud.github.io/bc-decisions/2026-12-19-n67-polish/ : the camera as now, one bar at the bottom, bolder arrow.
