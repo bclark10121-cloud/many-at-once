@@ -1,9 +1,10 @@
 # Many at Once: backlog
 
-Updated 2026-12-19 with 0.3.2. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
+Updated 2026-12-21 with 0.4.0. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
 
 ## Done
 
+- 0.4.0 Town (2026-12-21). The gate opens onto a market square where no grazer can come and health and mana refill fast. Her family keeps it: Aunt Sabina the smith buys and sells gear, Grandma Eusebia heals, Tito sells potions and bus tickets, Uncle Fermín runs the minibus. A chest by her house with an 8 by 6 grid, and coins in it are never lost in a fall. The bus whistle takes a ticket and brings the minibus anywhere on the pasture, and it takes her back to the same spot once. Buildings and the minibus turn see-through when they hide something. BC's picks: the market square, her family, painted with a small sway, tickets.
 - 0.3.2 The polish (2026-12-19). One bar at the bottom shows her shot and Through Shot with the button that fires each and the mana Through Shot costs, the potions between them. A framed HUD in the adobe and rust menu colors. Bolder inked arrows with no trail. Her bow drawn bolder with a dark string, a red grip and a bold nocked arrow. Painted pictures of every item in the bag, the card and on the grass. BC's picks: camera as now, one bar at the bottom, bolder arrow.
 - 0.3.1 The bow (2026-12-19). Bows replace slings: Short bow, Herder's bow and Long bow, and old saves keep their weapons. The herder rendered again with the Woven grip bow and a quiver, with real archery motions in eight directions. Arrows in flight and stuck in the turf. Heavy Stone becomes Through Shot: one arrow through every grazer in its line, with a personal best in Records. New bow sounds, the Glove and bow icon and the tagline "Let them crowd in. One arrow goes through them all." (BC's picks, "Use your recommendations").
 - 0.3.0 The look (2026-12-19). The herder and the grazers come from 3D models made from BC's approved views, drawn in eight directions: she stands, runs, walks, throws, throws on the run, casts Heavy Stone and falls, and the toads hop, lean back before a bite and lunge. The near pasture is painted from eight approved pictures: grass, marsh, earth and water, stone walls and round pens, the town wall and gate, the minibus stop, mounds, boulders and swaying reeds. She keeps walking at full speed while she throws (BC: "the character needs to be able to shoot and move at the same time").
@@ -13,11 +14,11 @@ Updated 2026-12-19 with 0.3.2. BC decides the order. This file is copied to the 
 
 ## Now
 
-- Next: BC's pick from the ideas below. The plan's next release is 0.4.0 Town.
+- Next: BC's pick. The plan's next release is 0.5.0 Levels and skills.
 
 ## Asked for by BC, not built yet
 
-- A classic isometric action role playing game with the same camera and main mechanics as the classics, minor changes only (BC, 2026-12-18). Releases 0.4 to 0.9 below.
+- A classic isometric action role playing game with the same camera and main mechanics as the classics, minor changes only (BC, 2026-12-18). Releases 0.5 to 0.9 below.
 - A boss inside the pump house ends the first area (BC, 2026-12-18). Its look and name come on a later decision page.
 - Inside the drum as the area after the lake pasture (BC, 2026-12-18).
 
@@ -25,57 +26,65 @@ Updated 2026-12-19 with 0.3.2. BC decides the order. This file is copied to the 
 
 The plan's releases:
 
-1. 0.4.0 Town: the smith who buys and sells gear, the healer, the potion stall, the stash and the whistle that calls the minibus home.
-2. 0.5.0 Levels and skills: XP, points for four stats, the skill tree and the first skill of each branch. Herding staffs come with the Staff branch.
-3. 0.6.0 The wet pasture and the reeds: zones 2 and 3, skitters, criers and spitters, zones in a new order each visit.
-4. 0.7.0 Champions: champion packs with random powers and named grazers.
-5. 0.8.0 Under the pump house: two dungeon floors, heavies and the boss that ends the first area.
-6. 0.9.0 The harder tier: the area again on a harder tier with better loot, and the minibus stops as waypoints.
+1. 0.5.0 Levels and skills: XP, points for four stats, the skill tree and the first skill of each branch. Herding staffs come with the Staff branch.
+2. 0.6.0 The wet pasture and the reeds: zones 2 and 3, skitters, criers and spitters, zones in a new order each visit.
+3. 0.7.0 Champions: champion packs with random powers and named grazers.
+4. 0.8.0 Under the pump house: two dungeon floors, heavies and the boss that ends the first area.
+5. 0.9.0 The harder tier: the area again on a harder tier with better loot, and the minibus stops as waypoints.
 
 More skills for the herder's tree:
 
-7. Bow: Skipping Arrow (glances off one grazer to the next).
-8. Staff: Hold the Line (a short guard that pushes back the next hits).
-9. Herd: Rope Pen (a ring that slows every foe inside).
+6. Bow: Skipping Arrow (glances off one grazer to the next).
+7. Staff: Hold the Line (a short guard that pushes back the next hits).
+8. Herd: Rope Pen (a ring that slows every foe inside).
 
 Small things found in 0.1.0:
 
-10. Keyboard keys of their own for Drink a health potion and Drink a mana potion. Today keys 1 to 4 drink belt slots.
-11. A short whistle or a step sound while walking.
+9. Keyboard keys of their own for Drink a health potion and Drink a mana potion. Today keys 1 to 4 drink belt slots.
+10. A short whistle or a step sound while walking.
 
 Small things found in 0.2.0:
 
-12. Twin Cord on a Shift click throw can send its second stone at the same grazer as the first.
-13. The bag screen lays itself out every frame while it is open. Lay it out only when something changes.
-14. The controller layout gets a fresh look with the skills in 0.5: the bag sits on RB until then.
+11. Twin Cord on a Shift click throw can send its second stone at the same grazer as the first.
+12. The bag screen lays itself out every frame while it is open. Lay it out only when something changes.
+13. The controller layout gets a fresh look with the skills in 0.5: the bag sits on RB until then.
 
 Small things found in 0.3.0:
 
-15. The town wall's tin cap reads as a broad rust band, and the gate's side walls stand taller than the town wall.
-16. Stone walls are two courses high, lower than in the reference pictures.
-17. The lake ripples repeat every 6 tiles.
-18. On the move her legs run toward her target, so running across her aim looks like a slide. A run that turns her hips toward the walk would fix it.
-19. A move or stop drops an attack, skill or pick waiting for the end of a throw, but not a waiting Shift click throw.
+14. The town wall's tin cap reads as a broad rust band, and the gate's side walls stand taller than the town wall.
+15. Stone walls are two courses high, lower than in the reference pictures.
+16. The lake ripples repeat every 6 tiles.
+17. On the move her legs run toward her target, so running across her aim looks like a slide. A run that turns her hips toward the walk would fix it.
+18. A move or stop drops an attack, skill or pick waiting for the end of a throw, but not a waiting Shift click throw.
 
 Small things found in 0.3.1:
 
-20. At full draw the arrow on her sprite points about 13 degrees off the line the real arrow flies.
-21. Arrows fly over walls and pens, as the stones did. They could stop at a wall.
+19. At full draw the arrow on her sprite points about 13 degrees off the line the real arrow flies.
+20. Arrows fly over walls and pens, as the stones did. They could stop at a wall.
 
 Small things found in 0.3.2:
 
-22. Clicking a round slot on the bar could fire the shot or Through Shot, for players who click the pictures.
-23. The bar keeps a fixed size with Large text. It could grow with the text size (G5.13).
-24. Holding the mouse to walk and dragging onto the bar keeps walking to the ground under the bar.
-25. In a window narrower than 16:9 the health frame overlaps the grazer bar.
+21. Clicking a round slot on the bar could fire the shot or Through Shot, for players who click the pictures.
+22. The bar keeps a fixed size with Large text. It could grow with the text size (G5.13).
+23. Holding the mouse to walk and dragging onto the bar keeps walking to the ground under the bar.
+24. In a window narrower than 16:9 the health frame overlaps the grazer bar.
+
+Small things found in 0.4.0:
+
+25. Sounds of their own for the bus whistle, the minibus and the coins changing hands. Today they reuse sounds the game already has.
+26. The minibus drives in over walls, pools and grazers.
+27. The keepers are small, and Aunt Sabina stands in the shade of her forge.
+28. Going home from the Menu with no coins on you still loses an older coin bag on Normal and Hard. The question warns about it.
+29. More for the family to say as the game goes on.
+30. The start screen could show the town the game now has.
 
 ## Later
 
-26. A second area: inside the drum, the decks of the sunken machine.
-27. More classes.
-28. Sets and more Gold thread items.
-29. Gambling at a market stall.
-30. A loot compare piece shared with Grave Odds through the kit (needs BC's yes, G10.5).
+31. A second area: inside the drum, the decks of the sunken machine.
+32. More classes.
+33. Sets and more Gold thread items.
+34. Gambling at a market stall.
+35. A loot compare piece shared with Grave Odds through the kit (needs BC's yes, G10.5).
 
 ## Not planned
 
@@ -100,3 +109,4 @@ Small things found in 0.3.2:
 - 2026-12-19: "default weapon should be a bow and arrow instead of current weapon", then "Bows replace slings" and "Ship 0.3.0, bow next".
 - 2026-12-19: "Start 0.3.1", then "Use your recommendations" on https://bclark10121-cloud.github.io/bc-decisions/2026-12-19-n67-bow/ : the Glove and bow icon, the Woven grip bow, Through Shot and the tagline "Let them crowd in. One arrow goes through them all."
 - 2026-12-19: "improve the character, the weapons, UI/UX, in the next release, the graphics are not great right now" and "the bow, the arrows, the graphic that shows what each button does". Picks on https://bclark10121-cloud.github.io/bc-decisions/2026-12-19-n67-polish/ : the camera as now, one bar at the bottom, bolder arrow.
+- 2026-12-20: "Start 0.4.0 Town". Picks on https://bclark10121-cloud.github.io/bc-decisions/2026-12-20-n67-town/ : the market square, her family, painted with a small sway, tickets for the whistle home. Then "Approve them" for the town art.
