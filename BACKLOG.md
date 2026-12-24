@@ -1,9 +1,10 @@
 # Many at Once: backlog
 
-Updated 2026-12-21 with 0.4.0. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
+Updated 2026-12-24 with 0.5.0. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
 
 ## Done
 
+- 0.5.0 Levels and skills (2026-12-24). Beaten grazers give XP, up to level 10. Each level fills health and mana and gives 5 stat points and 1 skill point. Strength, Agility, Vigor and Spirit. The skill tree is three knotted cords with one knot per point. Fan Shot looses a fan of arrows. The Bola pulls grazers into a bunch and holds them there. One button for each skill, a level bar on the bottom bar and Grandma Eusebia gives every point back for coins. Short notes show on screen again. BC's picks: Bow and Herd first, Bola, knotted cords, one button each, Grandma Eusebia for coins.
 - 0.4.0 Town (2026-12-21). The gate opens onto a market square where no grazer can come and health and mana refill fast. Her family keeps it: Aunt Sabina the smith buys and sells gear, Grandma Eusebia heals, Tito sells potions and bus tickets, Uncle Fermín runs the minibus. A chest by her house with an 8 by 6 grid, and coins in it are never lost in a fall. The bus whistle takes a ticket and brings the minibus anywhere on the pasture, and it takes her back to the same spot once. Buildings and the minibus turn see-through when they hide something. BC's picks: the market square, her family, painted with a small sway, tickets.
 - 0.3.2 The polish (2026-12-19). One bar at the bottom shows her shot and Through Shot with the button that fires each and the mana Through Shot costs, the potions between them. A framed HUD in the adobe and rust menu colors. Bolder inked arrows with no trail. Her bow drawn bolder with a dark string, a red grip and a bold nocked arrow. Painted pictures of every item in the bag, the card and on the grass. BC's picks: camera as now, one bar at the bottom, bolder arrow.
 - 0.3.1 The bow (2026-12-19). Bows replace slings: Short bow, Herder's bow and Long bow, and old saves keep their weapons. The herder rendered again with the Woven grip bow and a quiver, with real archery motions in eight directions. Arrows in flight and stuck in the turf. Heavy Stone becomes Through Shot: one arrow through every grazer in its line, with a personal best in Records. New bow sounds, the Glove and bow icon and the tagline "Let them crowd in. One arrow goes through them all." (BC's picks, "Use your recommendations").
@@ -14,11 +15,11 @@ Updated 2026-12-21 with 0.4.0. BC decides the order. This file is copied to the 
 
 ## Now
 
-- Next: BC's pick. The plan's next release is 0.5.0 Levels and skills.
+- 0.5.0 is out. Next in the plan is 0.5.1, herding staffs. BC picks.
 
 ## Asked for by BC, not built yet
 
-- A classic isometric action role playing game with the same camera and main mechanics as the classics, minor changes only (BC, 2026-12-18). Releases 0.5 to 0.9 below.
+- A classic isometric action role playing game with the same camera and main mechanics as the classics, minor changes only (BC, 2026-12-18). Releases 0.5.1 to 0.9 below.
 - A boss inside the pump house ends the first area (BC, 2026-12-18). Its look and name come on a later decision page.
 - Inside the drum as the area after the lake pasture (BC, 2026-12-18).
 
@@ -26,7 +27,7 @@ Updated 2026-12-21 with 0.4.0. BC decides the order. This file is copied to the 
 
 The plan's releases:
 
-1. 0.5.0 Levels and skills: XP, points for four stats, the skill tree and the first skill of each branch. Herding staffs come with the Staff branch.
+1. 0.5.1 Herding staffs: a new kind of weapon with its own swings, and Sweep, the first Staff skill.
 2. 0.6.0 The wet pasture and the reeds: zones 2 and 3, skitters, criers and spitters, zones in a new order each visit.
 3. 0.7.0 Champions: champion packs with random powers and named grazers.
 4. 0.8.0 Under the pump house: two dungeon floors, heavies and the boss that ends the first area.
@@ -47,7 +48,7 @@ Small things found in 0.2.0:
 
 11. Twin Cord on a Shift click throw can send its second stone at the same grazer as the first.
 12. The bag screen lays itself out every frame while it is open. Lay it out only when something changes.
-13. The controller layout gets a fresh look with the skills in 0.5: the bag sits on RB until then.
+13. Done in 0.5.0: the controller layout with the skills on X, RT and LT. The bag stays on RB.
 
 Small things found in 0.3.0:
 
@@ -77,6 +78,14 @@ Small things found in 0.4.0:
 28. Going home from the Menu with no coins on you still loses an older coin bag on Normal and Hard. The question warns about it.
 29. More for the family to say as the game goes on.
 30. The start screen could show the town the game now has.
+
+Small things found in 0.5.0:
+
+36. Triggers can't be picked on the Change controls page. That needs a change in the shared kit.
+37. She shows her bow while she throws the Bola. A throw of its own would fix it.
+38. Sounds of their own for Fan Shot, the Bola and a new level. Today they reuse the bow and gear sounds.
+39. The rope covers the front of a big bunch only.
+40. A crowd of 90 awake grazers runs at about 30 frames a second in the browser on a laptop, the same as in 0.4.0. Draw the crowd with less work.
 
 ## Later
 
@@ -110,3 +119,5 @@ Small things found in 0.4.0:
 - 2026-12-19: "Start 0.3.1", then "Use your recommendations" on https://bclark10121-cloud.github.io/bc-decisions/2026-12-19-n67-bow/ : the Glove and bow icon, the Woven grip bow, Through Shot and the tagline "Let them crowd in. One arrow goes through them all."
 - 2026-12-19: "improve the character, the weapons, UI/UX, in the next release, the graphics are not great right now" and "the bow, the arrows, the graphic that shows what each button does". Picks on https://bclark10121-cloud.github.io/bc-decisions/2026-12-19-n67-polish/ : the camera as now, one bar at the bottom, bolder arrow.
 - 2026-12-20: "Start 0.4.0 Town". Picks on https://bclark10121-cloud.github.io/bc-decisions/2026-12-20-n67-town/ : the market square, her family, painted with a small sway, tickets for the whistle home. Then "Approve them" for the town art.
+- 2026-12-21: "Start 0.5.0". Picks on https://bclark10121-cloud.github.io/bc-decisions/2026-12-21-n67-skills/ : Bow and Herd first with staffs in 0.5.1, Bola, knotted cords, one button each and points back from Grandma Eusebia for coins.
+- 2026-12-21: "lets do horizontal gameplay only for this gam". The game already was landscape only, and it stays that way.
