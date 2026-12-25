@@ -1,9 +1,10 @@
 # Many at Once: backlog
 
-Updated 2026-12-25 with 0.6.1. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
+Updated 2026-12-25. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
 
 ## Done
 
+- 0.7.0 Champions (2026-12-25). About one pack in five is a champion pack: one big leader with its normal pack, or three or four champions together. Any foe can be one. A champion wears wool tassels on a braided cord and the bar at the top names its power: Quick, Thick skin, Leaping, Rallying or Bursting. One power in the near and wet pastures, two in the reed beds. A leader, or the last of a few, always drops an item that is Banded or better. BC's picks: champions first with the named foes in 0.7.1, both kinds of pack, the wool tassels.
 - 0.6.1 The reeds (2026-12-25). A third zone, the reed beds: channels that wind between tall walls of reeds, with mud, shallow water, plank bridges, tied bundles and reed boats. Reeds stop arrows and mud, so they are cover for both sides. Spitters, frilled newts that keep their distance, rear up and throw mud. A ring shows where it lands. Mud slows your walk for a moment. A Through Shot, a swing or the Bola breaks the throw. A second gap in the wet pasture leads there, with a minibus stop of its own. BC's pick: the frilled newt.
 - 0.6.0 The wet pasture (2026-12-25). A second zone through a gap in the far wall, with a short fade: pools, shallow water that slows you and rows of cushion mounds. Skitters, running lake birds that come in flocks and scatter when one is hit. Criers, pouch herons whose cry wakes the next pack unless you stop it. Beaten packs stay beaten until you sleep at home. Then a new day puts both pastures in a new order. A minibus stop in the wet pasture with free rides to town and back. Closing the game keeps your place. BC's picks: the wet pasture first, a new day, through a gap with a short fade, the running lake bird, the pouch heron and the frilled newt.
 - 0.5.1 Herding staffs (2026-12-24). A second weapon beside the bow: the Short staff, the Herder's staff and the Long staff, each a shepherd's crook with its own slot. One press swaps bow and staff. The wide swing hits up to three grazers and pushes them back. Sweep, the first Staff skill, spins for as long as the button is held, with Hold or Toggle in Settings. The skill buttons and pictures follow the weapon in hand. Aunt Sabina gives the first staff. She swings, spins and throws the Bola with the crook in her hands, in eight directions. BC's picks: both ready, the wide swing, keep spinning, the shepherd's crook.
@@ -18,7 +19,7 @@ Updated 2026-12-25 with 0.6.1. BC decides the order. This file is copied to the 
 
 ## Now
 
-- Next: BC's pick. The plan has 0.7.0 Champions next.
+- Next: 0.7.1 The named thieves (BC's picks, 2026-12-25). Three foes the town has a name for: Eats Laundry, Sunday Bell and Wipes Windshields. One in every place each new day, each time in a different spot. Each gives a Banded item or better, and about one time in five its own Gold thread item. Their art needs BC's yes first.
 
 ## Asked for by BC, not built yet
 
@@ -32,7 +33,7 @@ The plan's releases:
 
 1. Done in 0.5.1: herding staffs and Sweep.
 2. Done in 0.6.0 and 0.6.1: the wet pasture, then the reeds and the spitters.
-3. 0.7.0 Champions: champion packs with random powers and named grazers.
+3. Done in 0.7.0: champion packs with random powers. The named foes come in 0.7.1.
 4. 0.8.0 Under the pump house: two dungeon floors, heavies and the boss that ends the first area.
 5. 0.9.0 The harder tier: the area again on a harder tier with better loot, and the minibus stops as waypoints.
 
