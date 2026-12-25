@@ -89,6 +89,12 @@ Small things found in 0.5.0:
 39. The rope covers the front of a big bunch only.
 40. A crowd of 90 awake grazers runs at about 30 frames a second in the browser on a laptop, the same as in 0.4.0. Draw the crowd with less work.
 
+Small things found in 0.6.0:
+
+41. The first text on the game page is dark on blue. A lighter sky or lighter text would read better.
+42. A slot in the list is three lines high, so five used slots scroll a little. A shorter date in the shared kit would make it two.
+43. The fade between pastures stays dark for up to about 1 second in the browser. Shorten it.
+
 ## Later
 
 31. A second area: inside the drum, the decks of the sunken machine.
