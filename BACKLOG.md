@@ -1,9 +1,10 @@
 # Many at Once: backlog
 
-Updated 2026-12-24 with 0.5.1. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
+Updated 2026-12-25 with 0.6.0. BC decides the order. This file is copied to the public page repo, so it never names the game this one is modeled on (BC, 2026-12-17).
 
 ## Done
 
+- 0.6.0 The wet pasture (2026-12-25). A second zone through a gap in the far wall, with a short fade: pools, shallow water that slows you and rows of cushion mounds. Skitters, running lake birds that come in flocks and scatter when one is hit. Criers, pouch herons whose cry wakes the next pack unless you stop it. Beaten packs stay beaten until you sleep at home. Then a new day puts both pastures in a new order. A minibus stop in the wet pasture with free rides to town and back. Closing the game keeps your place. BC's picks: the wet pasture first, a new day, through a gap with a short fade, the running lake bird, the pouch heron and the frilled newt.
 - 0.5.1 Herding staffs (2026-12-24). A second weapon beside the bow: the Short staff, the Herder's staff and the Long staff, each a shepherd's crook with its own slot. One press swaps bow and staff. The wide swing hits up to three grazers and pushes them back. Sweep, the first Staff skill, spins for as long as the button is held, with Hold or Toggle in Settings. The skill buttons and pictures follow the weapon in hand. Aunt Sabina gives the first staff. She swings, spins and throws the Bola with the crook in her hands, in eight directions. BC's picks: both ready, the wide swing, keep spinning, the shepherd's crook.
 - 0.5.0 Levels and skills (2026-12-24). Beaten grazers give XP, up to level 10. Each level fills health and mana and gives 5 stat points and 1 skill point. Strength, Agility, Vigor and Spirit. The skill tree is three knotted cords with one knot per point. Fan Shot looses a fan of arrows. The Bola pulls grazers into a bunch and holds them there. One button for each skill, a level bar on the bottom bar and Grandma Eusebia gives every point back for coins. Short notes show on screen again. BC's picks: Bow and Herd first, Bola, knotted cords, one button each, Grandma Eusebia for coins.
 - 0.4.0 Town (2026-12-21). The gate opens onto a market square where no grazer can come and health and mana refill fast. Her family keeps it: Aunt Sabina the smith buys and sells gear, Grandma Eusebia heals, Tito sells potions and bus tickets, Uncle Fermín runs the minibus. A chest by her house with an 8 by 6 grid, and coins in it are never lost in a fall. The bus whistle takes a ticket and brings the minibus anywhere on the pasture, and it takes her back to the same spot once. Buildings and the minibus turn see-through when they hide something. BC's picks: the market square, her family, painted with a small sway, tickets.
@@ -16,11 +17,11 @@ Updated 2026-12-24 with 0.5.1. BC decides the order. This file is copied to the 
 
 ## Now
 
-- Next: BC's pick. The plan has 0.6.0 The wet pasture and the reeds next.
+- Next: BC's pick. The plan has 0.6.1 The reeds next.
 
 ## Asked for by BC, not built yet
 
-- A classic isometric action role playing game with the same camera and main mechanics as the classics, minor changes only (BC, 2026-12-18). Releases 0.6.0 to 0.9 below.
+- A classic isometric action role playing game with the same camera and main mechanics as the classics, minor changes only (BC, 2026-12-18). Releases 0.6.1 to 0.9 below.
 - A boss inside the pump house ends the first area (BC, 2026-12-18). Its look and name come on a later decision page.
 - Inside the drum as the area after the lake pasture (BC, 2026-12-18).
 
@@ -29,7 +30,7 @@ Updated 2026-12-24 with 0.5.1. BC decides the order. This file is copied to the 
 The plan's releases:
 
 1. Done in 0.5.1: herding staffs and Sweep.
-2. 0.6.0 The wet pasture and the reeds: zones 2 and 3, skitters, criers and spitters, zones in a new order each visit.
+2. 0.6.1 The reeds: zone 3 with narrow channels between walls of reeds, and spitters, frilled newts that throw mud from a distance (BC's pick, 2026-12-24). The mud slows you. Done in 0.6.0: the wet pasture.
 3. 0.7.0 Champions: champion packs with random powers and named grazers.
 4. 0.8.0 Under the pump house: two dungeon floors, heavies and the boss that ends the first area.
 5. 0.9.0 The harder tier: the area again on a harder tier with better loot, and the minibus stops as waypoints.
